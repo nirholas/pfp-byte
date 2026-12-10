@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Create geometric SVG profile images optimized for the 4 KiB transaction ceiling.
+Wrap pasted text, such as SVG markup, in a hashed JSON envelope and show how it sizes against the 4,096-byte Solana transaction v1 limit. It generates, previews and validates no image.
 
 ## User flow
 
